@@ -1,0 +1,71 @@
+table{
+    text-align: center;
+    width: 80% ;
+    margin: 0 auto;
+    border: 2px solid #000;
+}
+td{
+    font-size: 2.5rem;
+    color: coral;
+
+}
+th{
+    font-size: 3.5rem;
+    color:darkblue;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+img{
+    height: 500px;
+    width: 100%;
+}
+header{
+    background-color: deepskyblue;
+    text-align: center;
+    padding: 10px;
+    font-size: 2.5rem;
+    color: #ffff;
+}
+nav{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    background-color: #deb88d;
+}
+a{
+    text-decoration: none;
+    font-size: 2rem;
+    color: black;
+}
+#HomePage{
+    background-color:  #000;
+}
+p{
+    font-size: 2rem;
+    color: #ff0000;
+}
+ul{
+    background-color: #ffd700;
+}
+.FormParagraph{
+     font-size: 2rem;
+     color: #000;
+}
+.FormDiv{
+    gap: 20px;
+}
+input{
+    width: 20%;
+}
+form{
+    width: 80%;
+    margin: 0 auto;
+}
+label{
+    padding-top: 20px;
+}
+.FormParagraph{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+input{
+    background-color: #ff83ff;
+}
